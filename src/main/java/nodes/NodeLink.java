@@ -1,15 +1,12 @@
 package nodes;
 
-import javax.xml.crypto.Data;
-import java.util.Dictionary;
-
 public class NodeLink {
     private final int start;
     private final int end;
     private final int id;
 
     private final boolean isExecution;
-    private final Datatype datatype;
+    private final DataType datatype;
 
     private static int nextLinkID = 1;
 
@@ -21,7 +18,7 @@ public class NodeLink {
         this.datatype = null;
     }
 
-    public NodeLink(int start, int end, Datatype datatype){
+    public NodeLink(int start, int end, DataType datatype){
         this.start = start;
         this.end = end;
         this.id = nextLinkID++;
@@ -45,7 +42,7 @@ public class NodeLink {
         return isExecution;
     }
 
-    public Datatype getDatatype() {
+    public DataType getDatatype() {
         return datatype;
     }
 }

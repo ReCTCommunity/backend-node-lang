@@ -1,6 +1,6 @@
 package languageNodes.mathNodes;
 
-import nodes.Datatype;
+import nodes.DataType;
 import nodes.MathNode;
 import nodes.NodeLink;
 import nodes.NodePin;
@@ -9,9 +9,9 @@ public class CastAnyToTypeNode extends MathNode {
     private final NodePin[] pins = new NodePin[3];
     public CastAnyToTypeNode()
     {
-        pins[0] = new NodePin(this, "Any", false, Datatype.Any);
-        pins[1] = new NodePin(this, "Type Reference", false, Datatype.Any);
-        pins[2] = new NodePin(this, "Result", true, Datatype.Any);
+        pins[0] = new NodePin(this, "Any", false, DataType.Any);
+        pins[1] = new NodePin(this, "Type Reference", false, DataType.Any);
+        pins[2] = new NodePin(this, "Result", true, DataType.Any);
     }
 
     @Override

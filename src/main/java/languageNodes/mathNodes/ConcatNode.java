@@ -1,6 +1,6 @@
 package languageNodes.mathNodes;
 
-import types.DataType;
+import nodes.DataType;
 import nodes.MathNode;
 import nodes.NodePin;
 

@@ -1,6 +1,6 @@
 package nodes;
 
-import types.NodeType;
+import nodes.NodeType;
 
 public abstract class Node {
     private final int nodeId;

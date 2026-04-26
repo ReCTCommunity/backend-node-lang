@@ -21,8 +21,6 @@ import languageNodes.controlNodes.SequenceNode;
 import languageNodes.controlNodes.WhileNode;
 import languageNodes.devNodes.PrintNode;
 import languageNodes.mathNodes.*;
-import types.DataType;
-import types.NodeType;
 
 import java.util.ArrayList;
 import java.util.HashMap;

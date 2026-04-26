@@ -1,7 +1,7 @@
 package languageNodes.controlNodes;
 
 import nodes.ControlNode;
-import nodes.Datatype;
+import nodes.DataType;
 import nodes.NodePin;
 
 public class IfNode extends ControlNode {
@@ -9,7 +9,7 @@ public class IfNode extends ControlNode {
 
     public IfNode() {
         super();
-        pins[0] = new NodePin(this, "Condition", false, Datatype.Bool);
+        pins[0] = new NodePin(this, "Condition", false, DataType.Bool);
         pins[1] = new NodePin(this, "True", true, true);
         pins[2] = new NodePin(this, "False", true, true);
     }

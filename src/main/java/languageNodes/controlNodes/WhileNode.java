@@ -1,7 +1,7 @@
 package languageNodes.controlNodes;
 
 import nodes.ControlNode;
-import types.DataType;
+import nodes.DataType;
 import nodes.NodePin;
 
 public class WhileNode extends ControlNode {
