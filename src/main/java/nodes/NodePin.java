@@ -1,6 +1,5 @@
 package nodes;
 
-import javax.xml.crypto.Data;
 import java.util.Dictionary;
 import java.util.Hashtable;
 
@@ -10,12 +9,13 @@ public class NodePin {
     private final int id;
     private final boolean output;
     private final boolean execution;
-    private Datatype datatype;
+    private DataType datatype;
     private final String name;
     private final Node myNode;
 
     private static int nextPinID = 1;
 
+    public Object LiteralValue;
     public boolean Connected;
 
     public NodePin(Node node, String name, boolean output, boolean execution) {
@@ -30,7 +30,7 @@ public class NodePin {
         AllPins.put(id, this);
     }
 
-    public NodePin(Node node, String name, boolean output, Datatype datatype) {
+    public NodePin(Node node, String name, boolean output, DataType datatype) {
         this.myNode = node;
         this.id = nextPinID++;
         this.output = output;
@@ -54,10 +54,10 @@ public class NodePin {
         return execution;
     }
 
-    public Datatype getDatatype() {
+    public DataType getDatatype() {
         return datatype;
     }
-    public void setDatatype(Datatype v) {
+    public void setDatatype(DataType v) {
         datatype = v;
     }
 

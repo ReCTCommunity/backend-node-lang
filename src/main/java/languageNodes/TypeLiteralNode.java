@@ -1,6 +1,6 @@
 package languageNodes;
 
-import nodes.Datatype;
+import nodes.DataType;
 import nodes.NodePin;
 import nodes.ValueNode;
 import nodes.ValueType;
@@ -11,10 +11,10 @@ public class TypeLiteralNode extends ValueNode {
     private int currentSelection;
     public TypeLiteralNode()
     {
-        pins[0] = new NodePin(this, "Type", true, Datatype.values()[0]);
-        literalOptions = new String[Datatype.values().length];
-        for (int i = 0; i < Datatype.values().length; i++) {
-            literalOptions[i] = Datatype.values()[i].toString();
+        pins[0] = new NodePin(this, "Type", true, DataType.values()[0]);
+        literalOptions = new String[DataType.values().length];
+        for (int i = 0; i < DataType.values().length; i++) {
+            literalOptions[i] = DataType.values()[i].toString();
         }
     }
 
@@ -45,7 +45,7 @@ public class TypeLiteralNode extends ValueNode {
 
     @Override
     public void OnValueChanged(Object value) {
-        pins[0].setDatatype(Datatype.values()[(Integer)value]);
+        pins[0].setDatatype(DataType.values()[(Integer)value]);
         currentSelection = (Integer)value;
     }
 }

@@ -1,6 +1,6 @@
 package nodes;
 
-import types.NodeType;
+import nodes.NodeType;
 
 public abstract class DevNode extends Node {
     private final NodePin[] executionPins = new NodePin[1];

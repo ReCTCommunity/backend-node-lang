@@ -1,6 +1,6 @@
 package languageNodes.mathNodes;
 
-import nodes.Datatype;
+import nodes.DataType;
 import nodes.MathNode;
 import nodes.NodePin;
 
@@ -8,8 +8,8 @@ public class GetCollectionLenghNode extends MathNode {
     private final NodePin[] pins = new NodePin[2];
     public GetCollectionLenghNode()
     {
-        pins[0] = new NodePin(this, "Collection", false, Datatype.Any);
-        pins[1] = new NodePin(this, "Length", true, Datatype.Int);
+        pins[0] = new NodePin(this, "Collection", false, DataType.Any);
+        pins[1] = new NodePin(this, "Length", true, DataType.Int);
     }
     @Override
     public NodePin[] getPins() {
